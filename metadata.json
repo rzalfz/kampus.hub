@@ -1,0 +1,6 @@
+{
+  "name": "Kampus Hub",
+  "description": "Platform penemuan dan pendaftaran kegiatan/event mahasiswa di lingkungan kampus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
